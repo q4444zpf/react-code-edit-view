@@ -1,0 +1,23 @@
+{
+  "name": "react-code-edit-view",
+  "version": "1.0.0",
+  "description": "React代码编辑器并同步预览功能",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "@monaco-editor/loader": "^1.4.0",
+    "monaco-editor": "^0.45.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@babel/standalone": "^7.23.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.1.4"
+  }
+}
